@@ -10,3 +10,6 @@ This is a trusted-friend prototype, not a competitive or secure multiplayer engi
 
 ## Testing
 JavaScript syntax checks and a two-browser smoke test (browser requests bridged to the local server because direct navigation is restricted in the test environment) covered creating/joining, readying, initial hands and two turn handoffs. Full card interactions, reconnection, reactions and Render deployment are not yet verified.
+
+## 2.1 Sealed multiplayer
+Host selects Sealed, card pool and 6/8/10/12 boosters. Both seats receive independent server-generated packs; open and select exactly 30 cards, then Ready. Server checks card multiplicities against each seat's pool. Rematch generates fresh packs. All sets default; 4 common/uncommon plus 1 rare (10% legendary upgrade when available). Pack contents are private from the other seat during the lobby, but the existing trusted-client match engine still exposes complete match state. No ranked play. Browser end-to-end testing remains required.
