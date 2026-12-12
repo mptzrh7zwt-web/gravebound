@@ -1,6 +1,6 @@
 {
   "name": "gravebound",
-  "version": "2.3.4-5",
+  "version": "2.3.4-11",
   "private": true,
   "scripts": {
     "start": "node server.js"
