@@ -1,1 +1,11 @@
-{"name": "gravebound", "version": "2.1.0", "private": true, "scripts": {"start": "node server.js"}, "engines": {"node": ">=20"}}
+{
+  "name": "gravebound",
+  "version": "2.3.4-5",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

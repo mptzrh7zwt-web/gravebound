@@ -13,3 +13,6 @@ JavaScript syntax checks and a two-browser smoke test (browser requests bridged 
 
 ## 2.1 Sealed multiplayer
 Host selects Sealed, card pool and 6/8/10/12 boosters. Both seats receive independent server-generated packs; open and select exactly 30 cards, then Ready. Server checks card multiplicities against each seat's pool. Rematch generates fresh packs. All sets default; 4 common/uncommon plus 1 rare (10% legendary upgrade when available). Pack contents are private from the other seat during the lobby, but the existing trusted-client match engine still exposes complete match state. No ranked play. Browser end-to-end testing remains required.
+
+## 2.3.4.5
+Merged the local battlefield and rules into the archived 2.1 multiplayer client. Upload all six files with their directory structure intact. Live repository comparison and full browser multiplayer testing are outstanding.
